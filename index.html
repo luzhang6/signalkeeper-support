@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal Keeper — 1987 Deep-Sea Relay Buoy Narrative Game for iOS</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <meta name="description" content="Operate a decaying 1987 deep-sea relay buoy above the Mariana Trench. Hand-crank power, tune live sonar waves, and decode mysterious transmissions on iOS." />
+  <meta property="og:title" content="Signal Keeper — Deep-Sea Narrative Game for iOS" />
+  <meta property="og:description" content="A finite-ending 1987 deep-sea relay buoy mystery with procedural audio, progressive CRT console reveals, and 3 endings. 100% offline, zero ads." />
+  <meta property="og:image" content="./icon.png" />
+  <style>
+    :root {
+      --bg-top: #070b10;
+      --bg-bot: #0c141d;
+      --amber: #faa83d;
+      --teal: #45d1c7;
+      --text: #edf3f7;
+      --muted: #93a6b8;
+      --card: rgba(18, 26, 35, 0.92);
+      --border: rgba(250, 168, 61, 0.25);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Mono", "Menlo", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg-top), var(--bg-bot));
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .app-icon {
+      width: 104px;
+      height: 104px;
+      border-radius: 24px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(250, 168, 61, 0.35);
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(69, 209, 199, 0.14);
+      border: 1px solid rgba(69, 209, 199, 0.45);
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.6px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 38px;
+      letter-spacing: -0.5px;
+      color: var(--amber);
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 auto;
+      max-width: 560px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: var(--amber);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-top: 22px;
+    }
+    .panel h2 {
+      margin-top: 0;
+      font-size: 19px;
+      color: var(--teal);
+    }
+    .panel p, .panel li {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      color: #d3dfe9;
+      font-size: 15px;
+    }
+    a {
+      color: var(--amber);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img class="app-icon" src="./icon.png" alt="Signal Keeper App Icon" />
+      <div><span class="badge">ORPHEUS-07 · MARIANA TRENCH · 1987</span></div>
+      <h1>Signal Keeper</h1>
+      <p class="subtitle">Operate a decaying deep-sea relay buoy in 1987—starting from a single hand-crank dynamo and escalating into power routing, frequency tuning, hull repair, and decoding mysterious transmissions from 10,890 meters below.</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Progressive CRT Console</h3>
+        <p>Starts ultra-minimal with a lone hand-crank button and organically reveals the Power Bus, Oscilloscope Signal Tuner, Teletype Decoder, and Hull Integrity panels.</p>
+      </div>
+      <div class="card">
+        <h3>Synthesized Deep-Sea Audio</h3>
+        <p>Real-time procedural radio static, harmonic carrier lock tones, mechanical relay clicks, and sonar pings powered by AVAudioEngine &amp; CoreHaptics—with a 1-tap mute toggle.</p>
+      </div>
+      <div class="card">
+        <h3>Finite Story &amp; 3 Endings</h3>
+        <p>A focused 30–45 minute narrative arc across 3 Acts with branching choices and 3 distinct endings archived locally on your device.</p>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2>Support &amp; FAQ</h2>
+      <ul>
+        <li><strong>How do I play?</strong> Crank the dynamo to reach 15 J and wake the Power Bus. Engage the Hydrophone breaker, sweep the 14–98 kHz band until the oscilloscope stabilizes, lock carrier frames, and decode transmissions on the Teletype panel.</li>
+        <li><strong>How do I restore Signal Keeper Pro?</strong> Open the Console Manual (gear icon in the top-right bar) and tap <em>Restore Purchases</em>.</li>
+        <li><strong>Can I play offline?</strong> Yes—100% of gameplay, synthesized audio, and saved logs run locally on your iPhone or iPad with zero account or login required.</li>
+        <li><strong>How do I reset or erase my data?</strong> Open the Console Manual (gear icon) and choose <em>Start New Watch</em> or <em>Delete All Local Data</em>.</li>
+      </ul>
+      <p>Need help or want to report an issue? Email <a href="mailto:luz94103@gmail.com">luz94103@gmail.com</a>.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Legal</h2>
+      <p>
+        <a href="./privacy.html">Privacy Policy &amp; Terms</a> &nbsp;•&nbsp;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Lu Zhang · Signal Keeper for iOS
+    </footer>
+  </div>
+</body>
+</html>
